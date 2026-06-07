@@ -255,7 +255,7 @@ Exemplo de resposta:
 
 Execute o comando abaixo no terminal:
 
-`git clone URL_DO_REPOSITORIO`
+`git clone https://github.com/LucasVinicius45/lunar-ark-computer-vision.git`
 
 Depois acesse a pasta do projeto:
 
@@ -306,22 +306,13 @@ Link do vídeo:
 
 **INSERIR LINK DO YOUTUBE OU GOOGLE DRIVE**
 
-O vídeo apresenta:
-
-- A proposta da solução;
-- O dataset criado;
-- O treinamento das CNNs;
-- A comparação dos modelos;
-- A matriz de confusão;
-- A demonstração funcional no Gradio.
-
 ---
 
 ## 👥 Integrantes
 
-- Lucas Vinicius — RM
-- Irana Pereira — RM
-- Mariana Melo — RM
+- Irana Pereira — RM 98593
+- Lucas Vinicius — RM 98480
+- Mariana Melo — RM 98121
 
 ---
 
