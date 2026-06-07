@@ -1,0 +1,3 @@
+Modelo,Descrição,Acurácia Teste,Loss Teste
+CNN Modelo 1,CNN simples com duas camadas convolucionais,1.0,1.71528867554116e-07
+CNN Modelo 2,CNN melhorada com data augmentation e dropout,1.0,1.1192359039569055e-07
