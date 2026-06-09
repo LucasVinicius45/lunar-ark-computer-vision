@@ -304,7 +304,7 @@ O notebook contém:
 
 Link do vídeo:
 
-**INSERIR LINK DO YOUTUBE OU GOOGLE DRIVE**
+**https://youtu.be/qbwnwhmny8I**
 
 ---
 
